@@ -4,6 +4,6 @@ Revisión 0.4 Oct 2019
 
 by ElectronicaCats
 
-![](https://drive.google.com/open?id=14CLvqxTd1s5wzQskZUWzDfdSrZVAHOUp)
+![](https://raw.githubusercontent.com/wiki/ElectronicCats/Cat_Finder/assets/01%20Modulo%20-%20Misi%C3%B3n%20a%20Marte.png)
 
 Manual
